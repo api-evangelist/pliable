@@ -64,52 +64,69 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Pliable is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
+Pliable is a data and AI analytics company for middle-market businesses that describes itself as "the AI brain for your business" and "the first agentic data team for middle-market businesses". Its platform connects to the systems a company already runs (such as Salesforce, NetSuite, HubSpot and on-prem SQL), builds a governed data foundation that reflects how the business sees itself, and gives teams an AI analyst that answers questions in seconds without a dedicated data engineering team. Product areas include AI Connect with MCP access, embedded analytics, and AI readiness services.
 
-**Areas:** Company
+**Areas:** Company · Artificial Intelligence · Analytics · Data Integration · Business Intelligence · Embedded Analytics · MCP
 
 ## Pliable on APIs.io
 
 Everything profiled for Pliable is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/pliable/](https://apis.io/providers/pliable/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [Pliable AI Connect (MCP)](https://apis.io/apis/pliable/pliable-ai-connect/) — Pliable AI Connect is a governed MCP connector: Pliable builds and maintains the connections to a customer's systems (modern APIs, databases, on-prem…
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Pliable Domain Security](https://apis.io/security/pliable/pliable-domain-security/)
+- [Pliable Trust Center](https://apis.io/security/pliable/pliable-trust-center/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Pliable Plans Pricing](https://apis.io/plans/pliable/pliable-plans-pricing/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.nasdaqprivatemarket.com/)
+- [Website](https://pliable.co)
+- [Documentation](https://docs.pliable.co/)
+- [Pricing](https://pliable.co/pricing)
+- [Blog](https://pliable.co/blog)
+- [Terms of service](https://pliable.co/terms)
+- [Privacy policy](https://pliable.co/privacy-policy)
+- [Status](https://status.pliable.co/)
 
 ## API Evangelist rating
 
-**Kin Score 1.7** — minimal · rubric 0.30.0 · scored 2026-12-19
+**Kin Score 24.6** — emerging · rubric 0.30.0 · scored 2026-12-24
 
 | Facet | Score |
 |---|---|
-| Discoverability | 26.8 |
+| Discoverability | 67.9 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 0.0 |
-| Developer ergonomics | 6.4 |
-| Access clarity | 0.0 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 18.3 |
+| Access clarity | 49.4 |
 
-**Agent readiness 6.2** — agent-aware
+**Agent readiness 18.0** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
-| Auth Clarity | — |
+| MCP Server | — |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | — |
@@ -120,9 +137,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
+| Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
@@ -132,7 +149,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/pliable/](https://apis.io/providers/pliable/).
 
